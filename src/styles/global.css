@@ -66,17 +66,6 @@ a:hover {
 
 /* — motion — */
 
-@keyframes ecl-transit {
-  0% { transform: translateX(-118%); }
-  50% { transform: translateX(0%); }
-  100% { transform: translateX(118%); }
-}
-
-@keyframes ecl-glow {
-  0%, 100% { opacity: 0.18; transform: scale(1); }
-  50% { opacity: 0.55; transform: scale(1.06); }
-}
-
 @keyframes ecl-rise {
   from { opacity: 0; transform: translateY(14px); }
   to { opacity: 1; transform: none; }
@@ -368,41 +357,20 @@ section {
 
 /* — the eclipse — */
 
-.eclipse {
+.hero-video {
   position: relative;
-  aspect-ratio: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-left: 2px solid var(--color-divider);
-}
-
-.eclipse-glow {
-  position: absolute;
-  width: 66%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--eclipse-corona);
-  filter: blur(26px);
-  animation: ecl-glow 6s ease-in-out infinite;
-}
-
-.eclipse-disc {
-  position: relative;
-  width: 62%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--eclipse-corona);
+  aspect-ratio: 16 / 9;
+  border: 2px solid var(--color-divider);
+  background: var(--eclipse-moon);
   overflow: hidden;
 }
 
-.eclipse-disc::after {
-  content: "";
+.hero-video iframe {
   position: absolute;
   inset: 0;
-  border-radius: 50%;
-  background: var(--eclipse-moon);
-  animation: ecl-transit 9s linear infinite;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 /* — roster — */
@@ -656,10 +624,6 @@ section {
     gap: 40px;
   }
 
-  .eclipse {
-    border-left: 0;
-    max-width: 320px;
-  }
 }
 
 @media (max-width: 640px) {
@@ -729,11 +693,6 @@ section {
 
   .ecl-rise,
   .ecl-rule,
-  .eclipse-glow,
-  .eclipse-disc::after {
-    animation: none !important;
-  }
-
   body {
     transition: none !important;
   }
