@@ -1,0 +1,48 @@
+---
+import { comparisons } from "../data/qualifier-comparison";
+import history from "../data/team-ratings.json";
+
+interface Props { name: string; teams: { number: number }[] }
+const { name, teams } = Astro.props;
+const numbers = new Set(teams.map(team => team.number));
+const rows = comparisons.filter(row => numbers.has(row.team.number));
+const asOf = new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Los_Angeles" }).format(new Date(history.updatedAt));
+const date = (value: string) => new Date(value + "T12:00:00Z").toLocaleDateString("en-US", {
+  month: "short", day: "numeric", year: "numeric", timeZone: "UTC"
+});
+const short = (name: string) => name.replace(/^NorCal (FTC - )?/, "").replace(/ Qualifying Tournament$/, " QT");
+---
+<div class="tracker" tabindex="0" role="region" aria-label={`${name} first qualifier comparison`}>
+  <table aria-label={`${name} first qualifier comparison`}>
+    <thead><tr>
+      <th scope="col">Team</th><th scope="col">First qualifier</th><th scope="col">Rank</th>
+      <th scope="col">W–L–T</th><th scope="col">Alliance</th><th scope="col">Playoff</th>
+      <th scope="col">Awards</th><th scope="col">Adv. pts</th><th scope="col">Adv?</th>
+      <th scope="col">2026–27</th><th scope="col">2025–26</th><th scope="col">Strength</th>
+    </tr></thead>
+    <tbody>
+      {rows.map(({ team, first, scheduled, current, past, stage, rookie, now, previous, strength }) => {
+        const upcoming = !first && scheduled && scheduled.date > asOf;
+        const record = first?.record;
+        return <tr data-team={`${team.number} ${team.name}`.toLowerCase()} data-number={team.number}>
+          <th scope="row"><a href={`https://ftc-events.firstinspires.org/team/${team.number}`}>{team.number}</a><small>{team.name}</small></th>
+          <td>{first ? <a href={first.url}>{short(first.name)}</a> : scheduled?.name ?? "Unconfirmed"}
+            {(first || scheduled) && <small>{date(first?.date ?? scheduled!.date)}</small>}</td>
+          {first ? <>
+            <td>{first.rank ?? "—"}{first.field && `/${first.field}`}</td>
+            <td>{record ? `${record.wins}–${record.losses}–${record.ties}` : "—"}</td>
+            <td>{first.alliance ?? "—"}</td>
+            <td>{first.playoff ?? "—"}</td>
+            <td>{first.awards.map(a => a.replace(/^(Winner|Finalist) #1$/, "$1 captain").replace(/^(Winner|Finalist) #2$/, "$1 pick").replace(/([a-z])([A-Z])/g, "$1 $2")).join(", ") || "—"}</td>
+            <td>{first.points ? <a href={`${first.url}/advancementpoints`}>{first.points}
+              <small>{first.place}/{first.field}{first.slots ? ` · ${first.slots} adv.` : ""}</small></a> : "—"}</td>
+            <td class:list={[{ advanced: first.advanced }]}>{first.advanced == null ? "—" : first.advanced ? "Yes" : "No"}</td>
+          </> : <td colspan="7" class:list={[{ upcoming }]}>{upcoming ? "Upcoming" : "No result reported"}</td>}
+          <td>{current ? <a href={current.url}>OPR {Math.round(current.opr!)}<small>Pct. {now}</small></a> : "—"}</td>
+          <td>{past ? <a href={past.url}>OPR {Math.round(past.opr!)}<small>Pct. {previous}</small></a> : rookie ? "Rookie" : "—"}{stage && <small>{stage}</small>}</td>
+          <td><span class:list={["history-score", `history-score--${({ Strong: "elite", Good: "high", Average: "medium", Weak: "low", Unknown: "unknown" })[strength]}`]}>{strength}{now == null && previous != null && " *"}</span></td>
+        </tr>
+      })}
+    </tbody>
+  </table>
+</div>

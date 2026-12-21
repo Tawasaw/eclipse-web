@@ -2,6 +2,7 @@
 """Rate published NorCal teams using auditable FTCScout historical results."""
 
 import argparse
+from first_results import add_reports
 from datetime import datetime, timezone
 import json
 from pathlib import Path
@@ -133,10 +134,37 @@ def rate_team(team, participations):
             "eventsWithRecords": len(played), "bestQualificationRecord": best_record}
 
 
+def previous_stage(events):
+    played = {entry["event"]["type"] for entry in events
+              if official(entry["event"]) and entry["event"]["season"] == RUBRIC["lastSeason"] - 1
+              and (entry["stats"] or {}).get("qualMatchesPlayed")}
+    if "FIRSTChampionship" in played:
+        return "Worlds"
+    if "Championship" in played:
+        return "Regional"
+    return "QT/League" if played else None
+
+
+def qualifier_results(team, events):
+    results = []
+    for entry in events:
+        event, stats = entry["event"], entry["stats"]
+        if (not official(event) or event["season"] < RUBRIC["lastSeason"] - 1
+                or event["type"] not in QUALIFIER_TYPES or not stats or not stats.get("qualMatchesPlayed")):
+            continue
+        awards = [award["type"] + (f" #{award['placement']}" if award.get("placement") else "")
+                  for award in team["awards"] if (award["event"]["season"], award["event"]["code"])
+                  == (event["season"], event["code"])]
+        results.append({**event_evidence(event, {key: stats[key] for key in ("wins", "losses", "ties")}),
+                        "date": event["start"], "rank": stats.get("rank"),
+                        "opr": (stats.get("opr") or {}).get("totalPoints"), "awards": awards})
+    return sorted(results, key=lambda result: (result["date"], result["code"]))
+
+
 def collect(numbers, cached_histories=None):
     cached_histories = cached_histories if cached_histories is not None else {}
     metadata = batch_query([
-        f"t{number}:teamByNumber(number:{number})" + "{number rookieYear activeSeasons awards{type event{" + EVENT_FIELDS + "}}}"
+        f"t{number}:teamByNumber(number:{number})" + "{number rookieYear activeSeasons awards{type placement event{" + EVENT_FIELDS + "}}}"
         for number in numbers])
     if set(metadata) != {f"t{number}" for number in numbers}:
         raise ValueError("FTCScout omitted requested teams")
@@ -148,6 +176,7 @@ def collect(numbers, cached_histories=None):
             continue
         if team["number"] != number:
             raise ValueError(f"FTCScout returned the wrong team for {number}")
+        team["activeSeasons"] = sorted(set(team["activeSeasons"]))
         for year in team["activeSeasons"]:
             if not RUBRIC["firstSeason"] <= year <= RUBRIC["lastSeason"]:
                 continue
@@ -158,7 +187,8 @@ def collect(numbers, cached_histories=None):
             stat_type = f"TeamEventStats{year}" + ("Trad" if year in (2020, 2021) else "")
             # Remote 2020/2021 events had no win/loss record and cannot earn win-based points.
             remote = f"... on TeamEventStats{year}Remote{{qualMatchesPlayed}}" if year in (2020, 2021) else ""
-            fields.append(f"t{number}s{year}:teamByNumber(number:{number})" + "{" + f"events(season:{year})" + "{event{" + EVENT_FIELDS + "} stats{" + f"... on {stat_type}" + "{wins losses ties qualMatchesPlayed} " + remote + "}}}")
+            extra = "rank opr{totalPoints}" if year >= RUBRIC["lastSeason"] - 1 else ""
+            fields.append(f"t{number}s{year}:teamByNumber(number:{number})" + "{" + f"events(season:{year})" + "{event{" + EVENT_FIELDS + "} stats{" + f"... on {stat_type}" + "{wins losses ties qualMatchesPlayed " + extra + "} " + remote + "}}}")
     print(f"Fetching {len(fields)} team-season histories for {len(numbers)} teams", flush=True)
     fetched = batch_query(fields)
     if set(fetched) != {field.split(":", 1)[0] for field in fields}:
@@ -176,6 +206,8 @@ def collect(numbers, cached_histories=None):
                         raise ValueError(f"Team {number} history disappeared during refresh")
                     events.extend(history["events"])
         ratings[str(number)] = rate_team(team, events)
+        ratings[str(number)]["qualifiers"] = qualifier_results(team, events)
+        ratings[str(number)]["previousStage"] = previous_stage(events)
         print(f"{number}: {ratings[str(number)]['score']} — {ratings[str(number)]['reason']}", flush=True)
     # Commit cached raw records only after every team has been scored successfully.
     # Keep records for teams temporarily absent from the NorCal roster.
@@ -196,12 +228,13 @@ def main():
     cached_histories = {}
     if args.cache.exists() and not args.refresh_history:
         cache = json.loads(args.cache.read_text())
-        if cache.get("version") == 1:
+        if cache.get("version") == 2:
             cached_histories = cache["histories"]
     ratings = collect(numbers, cached_histories)
+    add_reports(ratings, RUBRIC["lastSeason"])
     args.cache.parent.mkdir(parents=True, exist_ok=True)
     cache_temporary = args.cache.with_suffix(".tmp")
-    cache_temporary.write_text(json.dumps({"version": 1, "histories": cached_histories}) + "\n")
+    cache_temporary.write_text(json.dumps({"version": 2, "histories": cached_histories}) + "\n")
     cache_temporary.replace(args.cache)
     payload = {"updatedAt": datetime.now(timezone.utc).isoformat(), "source": "https://ftcscout.org/api",
                "firstSeason": RUBRIC["firstSeason"], "lastSeason": RUBRIC["lastSeason"],

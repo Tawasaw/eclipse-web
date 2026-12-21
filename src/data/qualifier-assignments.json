@@ -1,6 +1,6 @@
 {
   "season": "BIOBUZZ 2026–27",
-  "updatedAt": "2026-11-03T19:58:29.178004+00:00",
+  "updatedAt": "2026-12-21T02:28:27.722337+00:00",
   "source": "https://www.norcalftc.org/norcal-ftc-team-list-new/",
   "teams": [
     {
@@ -8,14 +8,20 @@
       "name": "Boss Bots",
       "city": "Moraga",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 596,
       "name": "SpectreBots",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "FOL_1"
+      ],
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 3470,
@@ -64,7 +70,7 @@
     },
     {
       "number": 4998,
-      "name": "SPQR - Senātus Populusque Rōboticus",
+      "name": "SPQR - Sen?tus Populusque R?boticus",
       "city": "Walnut Creek",
       "events": [],
       "unmappedEvents": [
@@ -75,7 +81,10 @@
       "number": 5206,
       "name": "The Knights of Ni",
       "city": "Stanford",
-      "events": [],
+      "events": [
+        "FOL_1",
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -92,7 +101,8 @@
       "name": "Ink and Metal",
       "city": "Fremont",
       "events": [
-        "ATH"
+        "ATH",
+        "ROS"
       ],
       "unmappedEvents": []
     },
@@ -101,9 +111,11 @@
       "name": "MSET CuttleFish",
       "city": "Saratoga",
       "events": [
-        "TPS_1"
+        "BRK"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 6286,
@@ -128,6 +140,7 @@
       "name": "Walbots",
       "city": "Mountain View",
       "events": [
+        "DUB",
         "SJ_2"
       ],
       "unmappedEvents": []
@@ -136,8 +149,12 @@
       "number": 7303,
       "name": "RoboAvatars",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 7390,
@@ -146,7 +163,9 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 7593,
@@ -164,7 +183,9 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 7854,
@@ -191,7 +212,9 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 8381,
@@ -209,7 +232,9 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 8577,
@@ -221,25 +246,41 @@
       ]
     },
     {
+      "number": 8625,
+      "name": "RHS Robotix",
+      "city": "Roseville",
+      "events": [],
+      "unmappedEvents": [
+        "League_NE"
+      ]
+    },
+    {
       "number": 8872,
       "name": "Robopocalypse",
       "city": "Santa Clara",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 9448,
       "name": "Wolves",
       "city": "San Francisco",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "DUB"
+      ],
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 9614,
       "name": "Hyperion",
       "city": "Fremont",
       "events": [
-        "FMT_1"
+        "FMT_1",
+        "SJ_1"
       ],
       "unmappedEvents": []
     },
@@ -247,15 +288,23 @@
       "number": 9657,
       "name": "Athena Robotics",
       "city": "San Jose",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 9784,
       "name": "Dry Ice",
       "city": "Belmont",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "DUB"
+      ],
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 10023,
@@ -264,14 +313,17 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 11311,
       "name": "Paragon",
       "city": "San Jose",
       "events": [
-        "ATH"
+        "ATH",
+        "ROS"
       ],
       "unmappedEvents": []
     },
@@ -282,6 +334,15 @@
       "events": [],
       "unmappedEvents": [
         "League_EB"
+      ]
+    },
+    {
+      "number": 12492,
+      "name": "Blender Bots",
+      "city": "San Jose",
+      "events": [],
+      "unmappedEvents": [
+        "League_SB"
       ]
     },
     {
@@ -298,6 +359,7 @@
       "name": "Kuriosity Robotics",
       "city": "Palo Alto",
       "events": [
+        "SC_1",
         "SJ_1"
       ],
       "unmappedEvents": []
@@ -306,16 +368,20 @@
       "number": 12869,
       "name": "Voyager 6+",
       "city": "San Ramon",
-      "events": [],
+      "events": [
+        "FOL_1"
+      ],
       "unmappedEvents": [
-        "LOD"
+        "FOL_2"
       ]
     },
     {
       "number": 13050,
-      "name": "SharkBytes",
+      "name": "The Daisy Chains",
       "city": "Hillsborough",
-      "events": [],
+      "events": [
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -331,14 +397,19 @@
       "number": 13216,
       "name": "Deja Vu",
       "city": "Santa Clara",
-      "events": [],
+      "events": [
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
       "number": 13217,
       "name": "Codo Dragons",
       "city": "Santa Clara",
-      "events": [],
+      "events": [
+        "ROS",
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -367,16 +438,20 @@
       "name": "RoboForce",
       "city": "Fremont",
       "events": [
-        "TPS_1"
+        "BRK"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 13981,
       "name": "QUACK",
       "city": "Atherton",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 14162,
@@ -385,11 +460,13 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 14259,
-      "name": "TURBΩ V8",
+      "name": "TURB? V8",
       "city": "Pleasanton",
       "events": [],
       "unmappedEvents": [
@@ -428,6 +505,7 @@
       "name": "TerraBats",
       "city": "San Jose",
       "events": [
+        "FOL_1",
         "SJ_2"
       ],
       "unmappedEvents": []
@@ -463,16 +541,20 @@
       "number": 16026,
       "name": "Alphabots",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": [
+      "events": [
+        "DUB",
         "LOD"
-      ]
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 16236,
       "name": "Juice",
       "city": "Folsom",
-      "events": [],
+      "events": [
+        "FOL_1",
+        "ROS"
+      ],
       "unmappedEvents": []
     },
     {
@@ -498,6 +580,7 @@
       "name": "Robo Racers",
       "city": "Dublin",
       "events": [
+        "FOL_1",
         "SJ_1"
       ],
       "unmappedEvents": []
@@ -518,7 +601,9 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 16688,
@@ -531,9 +616,11 @@
     },
     {
       "number": 16886,
-      "name": "Who charged the battery?",
+      "name": "Kevin",
       "city": "Atherton",
-      "events": [],
+      "events": [
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -574,7 +661,10 @@
       "number": 18271,
       "name": "RoBawks",
       "city": "Berkeley",
-      "events": [],
+      "events": [
+        "DUB",
+        "ROS"
+      ],
       "unmappedEvents": []
     },
     {
@@ -584,13 +674,16 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 18715,
       "name": "Artemis",
       "city": "San Jose",
       "events": [
+        "FOL_1",
         "SJ_1"
       ],
       "unmappedEvents": []
@@ -599,8 +692,12 @@
       "number": 19505,
       "name": "TerraRise",
       "city": "San Jose",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "FOL_1"
+      ],
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 19514,
@@ -613,8 +710,12 @@
       "number": 19639,
       "name": "Alphabots",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "BRK"
+      ],
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 19655,
@@ -637,29 +738,39 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 19862,
       "name": "Mecha Mantises",
       "city": "Fremont",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2",
+        "SAR"
+      ]
     },
     {
       "number": 19896,
       "name": "Measure Once Cut Twice",
       "city": "Atherton",
-      "events": [],
+      "events": [
+        "SC_1",
+        "SJ_1"
+      ],
       "unmappedEvents": []
     },
     {
       "number": 20163,
       "name": "Metal Maniacs",
       "city": "Folsom",
-      "events": [],
-      "unmappedEvents": [
+      "events": [
         "BRK"
+      ],
+      "unmappedEvents": [
+        "SAR"
       ]
     },
     {
@@ -687,7 +798,9 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 20405,
@@ -696,16 +809,19 @@
       "events": [
         "SJ_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 20791,
       "name": "Kronos",
       "city": "San Jose",
-      "events": [],
-      "unmappedEvents": [
-        "BRK"
-      ]
+      "events": [
+        "FOL_1",
+        "SJ_2"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 21027,
@@ -721,15 +837,18 @@
       "name": "Legend",
       "city": "Fremont",
       "events": [
-        "ATH"
+        "FOL_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 21316,
       "name": "Team Alpha",
       "city": "Fremont",
       "events": [
+        "DUB",
         "SJ_2"
       ],
       "unmappedEvents": []
@@ -753,18 +872,14 @@
       ]
     },
     {
-      "number": 21454,
-      "name": "GalaxyBots",
-      "city": "Fremont",
-      "events": [],
-      "unmappedEvents": []
-    },
-    {
       "number": 21463,
       "name": "Delta Robotics",
       "city": "San Jose",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2",
+        "SAR"
+      ]
     },
     {
       "number": 21776,
@@ -789,7 +904,9 @@
       "name": "The Dragons!",
       "city": "Belvedere Tiburon",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 21964,
@@ -814,7 +931,10 @@
       "name": "Maximum Overdrive",
       "city": "Fremont",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2",
+        "TPS_3"
+      ]
     },
     {
       "number": 22297,
@@ -823,7 +943,9 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 22904,
@@ -836,7 +958,9 @@
       "number": 22964,
       "name": "Skyline High School",
       "city": "Oakland",
-      "events": [],
+      "events": [
+        "BRK"
+      ],
       "unmappedEvents": []
     },
     {
@@ -846,14 +970,20 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 23157,
       "name": "Wolverine",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 23212,
@@ -871,14 +1001,19 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 23224,
       "name": "Cheesy Bytes",
       "city": "San Jose",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2",
+        "SC_2"
+      ]
     },
     {
       "number": 23229,
@@ -902,34 +1037,39 @@
       "number": 23279,
       "name": "Turbotrons",
       "city": "Pleasanton",
-      "events": [],
-      "unmappedEvents": [
+      "events": [
         "BRK"
+      ],
+      "unmappedEvents": [
+        "OAK"
       ]
     },
     {
       "number": 23287,
       "name": "SciRavens",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": [
-        "LOD"
-      ]
+      "events": [
+        "LOD",
+        "ROS"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 23292,
       "name": "SuperPowered Jalapenos",
       "city": "Sunnyvale",
-      "events": [],
-      "unmappedEvents": [
-        "BRK"
-      ]
+      "events": [
+        "BRK",
+        "FOL_1"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 23346,
       "name": "Kalipso Robotics",
       "city": "Palo Alto",
       "events": [
+        "DUB",
         "SJ_2"
       ],
       "unmappedEvents": []
@@ -947,17 +1087,19 @@
       "number": 23543,
       "name": "The Architects",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": [
-        "BRK"
-      ]
+      "events": [
+        "BRK",
+        "DUB"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 23586,
       "name": "Bacon Bots",
       "city": "Portola Valley",
       "events": [
-        "ATH"
+        "ATH",
+        "SC_1"
       ],
       "unmappedEvents": []
     },
@@ -966,7 +1108,8 @@
       "name": "Cuberobot",
       "city": "Palo Alto",
       "events": [
-        "ATH"
+        "ATH",
+        "SC_1"
       ],
       "unmappedEvents": []
     },
@@ -974,8 +1117,12 @@
       "number": 23642,
       "name": "Qbit",
       "city": "San Jose",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "DUB"
+      ],
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 23808,
@@ -990,16 +1137,19 @@
       "number": 23930,
       "name": "Iron Isopods",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": [
-        "LOD"
-      ]
+      "events": [
+        "LOD",
+        "ROS"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 24105,
       "name": "Lake Robotics",
       "city": "Upper Lake",
-      "events": [],
+      "events": [
+        "DUB"
+      ],
       "unmappedEvents": []
     },
     {
@@ -1025,7 +1175,18 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
+    },
+    {
+      "number": 24426,
+      "name": "Falcon Bots",
+      "city": "Fremont",
+      "events": [],
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 24610,
@@ -1059,6 +1220,7 @@
       "name": "Neodymium Zenith",
       "city": "Saratoga",
       "events": [
+        "FOL_1",
         "SJ_2"
       ],
       "unmappedEvents": []
@@ -1088,20 +1250,23 @@
       "events": [
         "ATH"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 25690,
       "name": "Evergreen Tech-a-Trons",
       "city": "San Jose",
       "events": [
+        "SC_1",
         "SJ_1"
       ],
       "unmappedEvents": []
     },
     {
       "number": 25725,
-      "name": "Raptor Force Engineering 25725",
+      "name": "Raptor Force Engineering",
       "city": "Lodi",
       "events": [],
       "unmappedEvents": [
@@ -1113,9 +1278,11 @@
       "name": "TechTalons",
       "city": "Folsom",
       "events": [
-        "TPS_1"
+        "ATH"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 25810,
@@ -1127,11 +1294,40 @@
       ]
     },
     {
+      "number": 25829,
+      "name": "Artemis Robotics",
+      "city": "Mill Valley",
+      "events": [],
+      "unmappedEvents": [
+        "League_PN"
+      ]
+    },
+    {
+      "number": 25830,
+      "name": "Maringineers",
+      "city": "Mill Valley",
+      "events": [],
+      "unmappedEvents": [
+        "League_PN"
+      ]
+    },
+    {
       "number": 25894,
       "name": "Scarlet Serpents",
       "city": "Union City",
       "events": [
         "FMT_1"
+      ],
+      "unmappedEvents": [
+        "TPS_3"
+      ]
+    },
+    {
+      "number": 25961,
+      "name": "RRR Riftbots",
+      "city": "Lathrop",
+      "events": [
+        "FOL_1"
       ],
       "unmappedEvents": []
     },
@@ -1169,13 +1365,16 @@
       "events": [
         "SJ_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 26121,
       "name": "Metal Benders",
       "city": "Sacramento",
       "events": [
+        "ROS",
         "SJ_1"
       ],
       "unmappedEvents": []
@@ -1193,6 +1392,15 @@
       "number": 26284,
       "name": "Cybercougars",
       "city": "Clovis",
+      "events": [],
+      "unmappedEvents": [
+        "League_CV"
+      ]
+    },
+    {
+      "number": 26285,
+      "name": "GEARdians",
+      "city": "Fresno",
       "events": [],
       "unmappedEvents": [
         "League_CV"
@@ -1232,20 +1440,27 @@
       "events": [
         "ATH"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 26586,
       "name": "The Argobots",
       "city": "Santa Clara",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 26713,
       "name": "RRR Roburritos",
       "city": "Lathrop",
       "events": [
+        "SC_1",
         "SJ_1"
       ],
       "unmappedEvents": []
@@ -1254,8 +1469,12 @@
       "number": 26890,
       "name": "Cold",
       "city": "Los Gatos",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 26891,
@@ -1280,7 +1499,8 @@
       "name": "QuantaMania",
       "city": "Mountain View",
       "events": [
-        "ATH"
+        "FOL_1",
+        "SC_1"
       ],
       "unmappedEvents": []
     },
@@ -1294,53 +1514,92 @@
       ]
     },
     {
+      "number": 27460,
+      "name": "Printed Penguins",
+      "city": "San Jose",
+      "events": [],
+      "unmappedEvents": [
+        "FOL_2",
+        "SAR"
+      ]
+    },
+    {
       "number": 27479,
       "name": "NO esc",
       "city": "San Jose",
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 27497,
       "name": "Poseidon",
       "city": "San Jose",
       "events": [
-        "FMT_2"
+        "BRK",
+        "SC_1"
       ],
       "unmappedEvents": []
+    },
+    {
+      "number": 27645,
+      "name": "Terra Nova Robotics",
+      "city": "Pacifica",
+      "events": [],
+      "unmappedEvents": [
+        "League_PN"
+      ]
     },
     {
       "number": 27669,
       "name": "Milpitas Xtreme Robotics",
       "city": "Milpitas",
-      "events": [],
-      "unmappedEvents": [
-        "BRK"
-      ]
+      "events": [
+        "BRK",
+        "ROS"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 27869,
       "name": "SJ Bees",
       "city": "San Jose",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "DUB"
+      ],
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 28118,
       "name": "Robo Stallions",
       "city": "Tracy",
       "events": [
+        "BRK",
         "FMT_1"
       ],
       "unmappedEvents": []
     },
     {
       "number": 28251,
-      "name": "Sharkbytes II",
+      "name": "MavBots",
       "city": "Burlingame",
-      "events": [],
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": []
+    },
+    {
+      "number": 28433,
+      "name": "SCHS RaiderBots",
+      "city": "San Jose",
+      "events": [
+        "FOL_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -1357,7 +1616,9 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 30449,
@@ -1375,7 +1636,9 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_4"
+      ]
     },
     {
       "number": 30467,
@@ -1411,7 +1674,9 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_4"
+      ]
     },
     {
       "number": 30508,
@@ -1429,13 +1694,16 @@
       "events": [
         "FMT_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_4"
+      ]
     },
     {
       "number": 30541,
       "name": "Electrobots",
       "city": "Santa Clara",
       "events": [
+        "DUB",
         "SJ_2"
       ],
       "unmappedEvents": []
@@ -1444,8 +1712,12 @@
       "number": 30569,
       "name": "Qtech",
       "city": "san jose",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 30592,
@@ -1454,15 +1726,19 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 30594,
       "name": "Owls",
       "city": "Danville",
-      "events": [],
-      "unmappedEvents": [
+      "events": [
         "BRK"
+      ],
+      "unmappedEvents": [
+        "OAK"
       ]
     },
     {
@@ -1470,15 +1746,18 @@
       "name": "Eclipse",
       "city": "San Jose",
       "events": [
-        "TPS_1"
+        "SJ_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 30619,
       "name": "Mars Rovers",
       "city": "San Jose",
       "events": [
+        "ROS",
         "TPS_2"
       ],
       "unmappedEvents": []
@@ -1488,7 +1767,8 @@
       "name": "Brickbots",
       "city": "Fremont",
       "events": [
-        "TPS_1"
+        "ATH",
+        "SC_1"
       ],
       "unmappedEvents": []
     },
@@ -1496,7 +1776,9 @@
       "number": 30695,
       "name": "Ihsan Innovators",
       "city": "San Jose",
-      "events": [],
+      "events": [
+        "FOL_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -1506,7 +1788,9 @@
       "events": [
         "SJ_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 30772,
@@ -1524,7 +1808,9 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 31011,
@@ -1533,6 +1819,15 @@
       "events": [],
       "unmappedEvents": [
         "League_CV"
+      ]
+    },
+    {
+      "number": 31022,
+      "name": "Cyber Strix",
+      "city": "Mountain House",
+      "events": [],
+      "unmappedEvents": [
+        "League_NE"
       ]
     },
     {
@@ -1567,14 +1862,43 @@
       "name": "Electra Lions",
       "city": "San Jose",
       "events": [
-        "TPS_1"
+        "BRK"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 31172,
       "name": "Crescent Valley P.A.W.",
       "city": "Visalia",
+      "events": [],
+      "unmappedEvents": [
+        "League_CV"
+      ]
+    },
+    {
+      "number": 31173,
+      "name": "Project S.O.U.T.H. Cyberhorns",
+      "city": "Fresno",
+      "events": [],
+      "unmappedEvents": [
+        "League_CV"
+      ]
+    },
+    {
+      "number": 31174,
+      "name": "Aztec Robotics",
+      "city": "Mendota",
+      "events": [],
+      "unmappedEvents": [
+        "League_CV"
+      ]
+    },
+    {
+      "number": 31175,
+      "name": "Smashing Pumpkins",
+      "city": "Madera",
       "events": [],
       "unmappedEvents": [
         "League_CV"
@@ -1599,20 +1923,41 @@
       ]
     },
     {
+      "number": 31179,
+      "name": "VHEA DeathStarz",
+      "city": "Fresno",
+      "events": [],
+      "unmappedEvents": [
+        "League_CV"
+      ]
+    },
+    {
+      "number": 31187,
+      "name": "Infinity Coders",
+      "city": "Santa Clara",
+      "events": [],
+      "unmappedEvents": [
+        "SC_2"
+      ]
+    },
+    {
       "number": 31263,
       "name": "Olympians",
       "city": "Santa Clara",
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 31554,
       "name": "Panthers",
       "city": "San Jose",
       "events": [
-        "ATH"
+        "ATH",
+        "SC_1"
       ],
       "unmappedEvents": []
     },
@@ -1638,8 +1983,12 @@
       "number": 31782,
       "name": "TechMasters",
       "city": "Folsom",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "SC_1"
+      ],
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 31785,
@@ -1648,13 +1997,18 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_4"
+      ]
     },
     {
       "number": 31788,
       "name": "javaJuice",
       "city": "Los Gatos",
-      "events": [],
+      "events": [
+        "FOL_1",
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -1668,10 +2022,10 @@
       "number": 31863,
       "name": "The Placeholders",
       "city": "San Carlos",
-      "events": [
-        "TPS_1"
-      ],
-      "unmappedEvents": []
+      "events": [],
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 31902,
@@ -1680,15 +2034,19 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 31921,
       "name": "Botzilla",
       "city": "Cupertino",
-      "events": [],
-      "unmappedEvents": [
+      "events": [
         "LOD"
+      ],
+      "unmappedEvents": [
+        "FOL_2"
       ]
     },
     {
@@ -1704,19 +2062,31 @@
       "number": 32130,
       "name": "Aureoboros",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": [
-        "BRK"
-      ]
+      "events": [
+        "BRK",
+        "FOL_1"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 32157,
       "name": "Lotus Logic",
       "city": "LATHROP",
       "events": [
-        "FMT_2"
+        "DUB"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_4"
+      ]
+    },
+    {
+      "number": 32193,
+      "name": "Chilla-Gorillas",
+      "city": "San Rafael",
+      "events": [],
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 32245,
@@ -1740,21 +2110,29 @@
       "number": 32428,
       "name": "Lightning Machines",
       "city": "Fremont",
-      "events": [],
+      "events": [
+        "DUB",
+        "ROS"
+      ],
       "unmappedEvents": []
     },
     {
       "number": 32588,
       "name": "Cyber Tigers",
       "city": "Arcata",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "FOL_1"
+      ],
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 32646,
       "name": "Spark Motors",
       "city": "Cupertino",
       "events": [
+        "FOL_1",
         "TPS_2"
       ],
       "unmappedEvents": []
@@ -1770,7 +2148,10 @@
       "number": 32798,
       "name": "Summit Robotics",
       "city": "Mountain House",
-      "events": [],
+      "events": [
+        "FOL_1",
+        "SJ_2"
+      ],
       "unmappedEvents": []
     },
     {
@@ -1787,9 +2168,28 @@
       "name": "Impact Drivers",
       "city": "Fremont",
       "events": [
-        "FMT_2"
+        "SC_1",
+        "SJ_2"
       ],
       "unmappedEvents": []
+    },
+    {
+      "number": 33803,
+      "name": "Polaris Nova",
+      "city": "Fremont",
+      "events": [],
+      "unmappedEvents": [
+        "SAR"
+      ]
+    },
+    {
+      "number": 33890,
+      "name": "Gunderson Grizzlies",
+      "city": "San Jose",
+      "events": [],
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 35719,
@@ -1798,7 +2198,9 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 35758,
@@ -1807,7 +2209,9 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 35788,
@@ -1823,7 +2227,10 @@
       "name": "Overcharged Ions",
       "city": "Livermore",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK",
+        "SAR"
+      ]
     },
     {
       "number": 35831,
@@ -1847,16 +2254,22 @@
       "number": 35995,
       "name": "TerraBlaze",
       "city": "San Jose",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "FOL_1"
+      ],
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 36029,
       "name": "CreaTech",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": [
+      "events": [
         "LOD"
+      ],
+      "unmappedEvents": [
+        "FOL_2"
       ]
     },
     {
@@ -1866,14 +2279,18 @@
       "events": [
         "SJ_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 36120,
       "name": "Banana Bots",
       "city": "Fremont",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 36121,
@@ -1886,12 +2303,14 @@
     },
     {
       "number": 36397,
-      "name": "Variable Velocity !",
+      "name": "Variable Velocity",
       "city": "Fremont",
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 36398,
@@ -1909,23 +2328,30 @@
       "events": [
         "SJ_1"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 36420,
       "name": "AxoBotls",
       "city": "Lathrop",
-      "events": [],
-      "unmappedEvents": [
-        "LOD"
-      ]
+      "events": [
+        "LOD",
+        "ROS"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 36424,
       "name": "Underengineered Toasters",
       "city": "Danville",
-      "events": [],
-      "unmappedEvents": []
+      "events": [
+        "ATH"
+      ],
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 36529,
@@ -1934,6 +2360,16 @@
       "events": [],
       "unmappedEvents": [
         "League_SB"
+      ]
+    },
+    {
+      "number": 36541,
+      "name": "Vector Robotics",
+      "city": "Lathrop",
+      "events": [],
+      "unmappedEvents": [
+        "FOL_2",
+        "SAR"
       ]
     },
     {
@@ -1958,7 +2394,9 @@
       "number": 36674,
       "name": "Apex Robotics",
       "city": "Tracy",
-      "events": [],
+      "events": [
+        "FOL_1"
+      ],
       "unmappedEvents": [
         "TPS_4"
       ]
@@ -1974,7 +2412,7 @@
     },
     {
       "number": 36721,
-      "name": "Team Janitors",
+      "name": "The Janitors",
       "city": "Pleasanton",
       "events": [],
       "unmappedEvents": [
@@ -1991,20 +2429,15 @@
       ]
     },
     {
-      "number": 36867,
-      "name": "Paradise Adventist Robotics",
-      "city": "Paradise",
-      "events": [],
-      "unmappedEvents": []
-    },
-    {
       "number": 36871,
       "name": "Team Jupiter",
       "city": "Santa Clara",
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "FOL_2"
+      ]
     },
     {
       "number": 37055,
@@ -2013,21 +2446,26 @@
       "events": [
         "TPS_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 37100,
       "name": "Liberty1Robotics",
       "city": "Brentwood",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 37163,
       "name": "Orbital Escape",
       "city": "Fremont",
       "events": [
-        "FMT_1"
+        "FMT_1",
+        "FOL_1"
       ],
       "unmappedEvents": []
     },
@@ -2067,7 +2505,7 @@
     },
     {
       "number": 37260,
-      "name": "Chips’n Salsa",
+      "name": "Chipsn Salsa",
       "city": "Oakland",
       "events": [],
       "unmappedEvents": [
@@ -2076,7 +2514,7 @@
     },
     {
       "number": 37261,
-      "name": "FTC NewTeam Ewing",
+      "name": "We Brake For Kevin",
       "city": "Oakland",
       "events": [],
       "unmappedEvents": [
@@ -2088,6 +2526,7 @@
       "name": "Rockin Robos",
       "city": "Rocklin",
       "events": [
+        "ROS",
         "TPS_2"
       ],
       "unmappedEvents": []
@@ -2112,7 +2551,7 @@
     },
     {
       "number": 37265,
-      "name": "FTC NewTeam Spivak",
+      "name": "The Troubled Shooters",
       "city": "Oakland",
       "events": [],
       "unmappedEvents": [
@@ -2141,17 +2580,20 @@
       "number": 37338,
       "name": "The Wildcats",
       "city": "San Ramon",
-      "events": [],
-      "unmappedEvents": [
-        "BRK"
-      ]
+      "events": [
+        "BRK",
+        "DUB"
+      ],
+      "unmappedEvents": []
     },
     {
       "number": 37350,
       "name": "Blue Brickbots",
       "city": "Fremont",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 37354,
@@ -2176,7 +2618,9 @@
       "events": [
         "ATH"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 37404,
@@ -2201,15 +2645,19 @@
       "name": "GearShift Robotics",
       "city": "Milpitas",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 37433,
       "name": "Stacktrace",
       "city": "Fremont",
-      "events": [],
-      "unmappedEvents": [
+      "events": [
         "LOD"
+      ],
+      "unmappedEvents": [
+        "SAR"
       ]
     },
     {
@@ -2226,7 +2674,8 @@
       "name": "Botrageous",
       "city": "Los Gatos",
       "events": [
-        "FMT_1"
+        "FMT_1",
+        "FOL_1"
       ],
       "unmappedEvents": []
     },
@@ -2242,8 +2691,17 @@
       "name": "Unity Robotics",
       "city": "San Jose",
       "events": [
-        "TPS_1"
+        "SJ_2"
       ],
+      "unmappedEvents": [
+        "TPS_4"
+      ]
+    },
+    {
+      "number": 37888,
+      "name": "Jr. Aztecs",
+      "city": "Mendota",
+      "events": [],
       "unmappedEvents": []
     },
     {
@@ -2253,7 +2711,9 @@
       "events": [
         "ATH"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 38063,
@@ -2275,7 +2735,9 @@
       "number": 38123,
       "name": "Whats our name again",
       "city": "Atherton",
-      "events": [],
+      "events": [
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -2298,14 +2760,20 @@
       "number": 38188,
       "name": "Spark Apex",
       "city": "Cupertino",
-      "events": [],
+      "events": [
+        "ROS",
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
       "number": 38190,
       "name": "Spark Servos",
       "city": "Cupertino",
-      "events": [],
+      "events": [
+        "ROS",
+        "SC_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -2313,7 +2781,9 @@
       "name": "Fusion X",
       "city": "Fremont",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SC_2"
+      ]
     },
     {
       "number": 38299,
@@ -2322,7 +2792,9 @@
       "events": [
         "SJ_2"
       ],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 38459,
@@ -2333,16 +2805,21 @@
     },
     {
       "number": 38539,
-      "name": "Queen Bees",
+      "name": "Artemis",
       "city": "Santa Rosa",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "League_NE"
+      ]
     },
     {
       "number": 38552,
       "name": "LucidBots",
       "city": "Folsom",
-      "events": [],
+      "events": [
+        "FOL_1",
+        "ROS"
+      ],
       "unmappedEvents": []
     },
     {
@@ -2371,13 +2848,17 @@
       "name": "mh-ftc-bots",
       "city": "Mountain House",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
     },
     {
       "number": 38717,
       "name": "Cougar Robotics",
       "city": "Oakland",
-      "events": [],
+      "events": [
+        "DUB"
+      ],
       "unmappedEvents": []
     },
     {
@@ -2385,13 +2866,17 @@
       "name": "Rise",
       "city": "Fremont",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "TPS_3"
+      ]
     },
     {
       "number": 38834,
       "name": "TechFire",
       "city": "Dublin",
-      "events": [],
+      "events": [
+        "SJ_1"
+      ],
       "unmappedEvents": []
     },
     {
@@ -2399,14 +2884,38 @@
       "name": "RyuBots",
       "city": "Fremont",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "OAK"
+      ]
+    },
+    {
+      "number": 39035,
+      "name": "AVS Aviators",
+      "city": "San Francisco",
+      "events": [],
+      "unmappedEvents": [
+        "League_PN"
+      ]
     },
     {
       "number": 39109,
       "name": "Deus Machina",
       "city": "San Ramon",
+      "events": [
+        "FOL_1"
+      ],
+      "unmappedEvents": [
+        "FOL_2"
+      ]
+    },
+    {
+      "number": 39125,
+      "name": "The Fast and Curious",
+      "city": "San Jose",
       "events": [],
-      "unmappedEvents": []
+      "unmappedEvents": [
+        "SAR"
+      ]
     },
     {
       "number": 39360,

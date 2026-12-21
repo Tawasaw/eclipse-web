@@ -37,6 +37,11 @@
       "capacity": 16
     },
     {
+      "id": "BRK",
+      "name": "Berkeley",
+      "date": "2026-12-06"
+    },
+    {
       "id": "SJ_2",
       "name": "San Jose #2",
       "date": "2026-12-12",
@@ -49,6 +54,32 @@
       "date": "2026-12-13",
       "location": "The Play Space - San Jose",
       "capacity": 16
+    },
+    {
+      "id": "LOD",
+      "name": "San Jose #6",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "SC_1",
+      "name": "Santa Clara #1",
+      "date": "2027-01-16"
+    },
+    {
+      "id": "DUB",
+      "name": "Dublin",
+      "date": "2027-01-17"
+    },
+    {
+      "id": "FOL_1",
+      "name": "Folsom #1",
+      "date": "2027-01-23"
+    },
+    {
+      "id": "ROS",
+      "name": "Roseville",
+      "date": "2027-01-30",
+      "location": "Roseville HS"
     }
   ]
 }

@@ -76,8 +76,7 @@ minutes for the full NorCal roster.
 
 ## Dates and event codes
 
-`src/data/qualifier-events.json` contains the seven dates, locations, and
-capacities from the supplied 2026 NorCal qualifying preference table. For
+`src/data/qualifier-events.json` contains the dated assignments from the 2026 NorCal preference table and the Roseville tracker, with venues and capacities where available. For
 example, `TPS_1` maps to **TPS #1**, December 5, 2026, at The Play Space.
 Codes match without spaces, underscores, punctuation, or case; no fuzzy matches
 or inferred dates are used. Additional published codes and league teams appear
@@ -137,3 +136,25 @@ The best event qualification record is shown instead of a pooled record to
 avoid double counting league standings that can contain earlier league meets.
 Tests cover all ten levels, division/overall distinctions, rookies vs. absent
 history, qualification thresholds, excluded events, and failed-refresh retention.
+
+## First qualifier comparison
+
+Open [Roseville](https://eclipse30618.com/qualifiers/?event=ROS) or choose an event on the qualifiers
+page. The table uses the earliest completed qualifier, league tournament or
+super qualifier with qualification matches this season. Until then it shows
+the earliest dated assignment on file. Unknown event codes have no inferred date.
+Team details and historical badges are available below each table.
+
+The ratings refresh also saves two seasons of FTCScout event ranks, records,
+awards and total-points OPR. Each season uses a team's highest qualifier OPR.
+Percentiles are the rounded percentage of roster teams with a reported peak
+at or below that score, calculated separately for each season. Strength uses
+the current percentile or the previous one (*) if necessary. The thresholds
+are 85 for Strong, 65 for Good and 40 for Average. Lower scores are Weak.
+Teams with neither value are Unknown. These are Eclipse estimates.
+Last season’s stage requires qualification matches at that level.
+
+FIRST advancement and playoff reports supplement the first event. The table
+uses the report's advancement numbers and the 2026–27 playoff point values
+of 40, 20, 10 and 5 for first through fourth. Check those values at season
+rollover. Missing optional reports leave cells blank (—) until a later refresh.

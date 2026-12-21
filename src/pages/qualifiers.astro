@@ -4,6 +4,7 @@ import config from "../data/qualifier-events.json";
 import snapshot from "../data/qualifier-assignments.json";
 import history from "../data/team-ratings.json";
 import rubric from "../data/team-rating-rubric.json";
+import QualifierTable from "../components/QualifierTable.astro";
 import QualifierTeam from "../components/QualifierTeam.astro";
 import type { TeamRating } from "../data/team-rating";
 
@@ -34,7 +35,7 @@ type EventGroup = {
   capacity?: number;
 };
 const categories: { id: string; name: string; description: string; groups: EventGroup[] }[] = [
-  { id: "qualifiers", name: "Dated qualifiers", description: "November–December qualifiers, in date order.",
+  { id: "qualifiers", name: "Dated qualifiers", description: "November through January, in date order.",
     groups: config.events.map(event => ({ ...event, teams: snapshot.teams.filter(team => team.events.includes(event.id)) })) },
   { id: "leagues", name: "Leagues", description: "Teams grouped by their published NorCal league code.",
     groups: outsideGroups.filter(group => /^League_/i.test(group.id)) },
@@ -74,7 +75,14 @@ const categories: { id: string; name: string; description: string; groups: Event
           <p>Published assignments from <a href={snapshot.source}>NorCal FTC</a>. Refreshes nightly; assignments may change.</p>
           <p class="qualifier-updated">Last successful refresh: <time datetime={snapshot.updatedAt}>{updated} Pacific</time> · {snapshot.teams.length} teams checked</p>
           <p id="stale-note" hidden>The latest refresh is more than two days old. Check NorCal FTC for current assignments.</p>
-          <p class="qualifier-rating-intro">The badge beside each name is a <a href="#rating-method">1–10 history rating</a>. Red 10/10 marks a Worlds overall finalist or champion. Open “Rating details” for the result behind a score.</p>
+          <p class="qualifier-rating-intro">Compare first qualifier results and peak OPR across two seasons. An asterisk marks strength based on last season. <a href="?event=ROS">View Roseville</a> or choose another event below.</p>
+          <details class="qualifier-rating-intro">
+            <summary>How to read the tables</summary>
+            <p>Results through {ratingUpdated} Pacific. Select an event or OPR for its FIRST results. Until results arrive, the table shows the earliest dated assignment on file. Yellow marks an upcoming assignment. A dash means no reported value or no applicable result.</p>
+            <p>OPR estimates a robot’s scoring contribution. Each season’s percentile compares peak event OPR among listed teams with results in qualifiers or league tournaments. Strength uses this season’s percentile, or last season’s when marked *. Strong starts at 85, Good at 65, Average at 40 and Weak is below 40. Last season’s stage shows the highest level with recorded qualification matches.</p>
+            <p>Advancement points link to FIRST’s report. The figures below show place, field size and how many advanced. Scroll across for both seasons and strength.</p>
+          </details>
+          <p class="qualifier-rating-intro">The badge in team details is a <a href="#rating-method">1–10 history rating</a>. Red 10/10 marks a Worlds overall finalist or champion. Open “Rating details” for the result behind a score.</p>
         </section>
 
         <form class="qualifier-filters" id="qualifier-filters" role="search" hidden>
@@ -116,15 +124,19 @@ const categories: { id: string; name: string; description: string; groups: Event
                 <section class="qualifier-event" data-event={group.id} data-event-category={category.id} aria-labelledby={`title-${group.id}`}>
                   <div class="qualifier-event-head">
                     <div>
-                      {group.date ? <p class="eyebrow"><time datetime={group.date}>{date(group.date)}, 2026</time></p> : <p class="eyebrow">{group.id}</p>}
+                      {group.date ? <p class="eyebrow"><time datetime={group.date}>{date(group.date)}, {group.date.slice(0, 4)}</time></p> : <p class="eyebrow">{group.id}</p>}
                       <h3 id={`title-${group.id}`}>{group.name}</h3>
                       {group.location && <p>{group.location}</p>}
                     </div>
                     <p class="qualifier-count"><strong>{group.teams.length}</strong> assigned{group.capacity ? ` / ${group.capacity} capacity` : " teams"}</p>
                   </div>
-                  {group.teams.length ? <ul class="qualifier-teams">
+                  {group.teams.length ? <>
+                    <QualifierTable name={group.name} teams={group.teams} />
+                    <details class="tracker-details">
+                    <summary>Team details and history ratings</summary>
+                    <ul class="qualifier-teams">
                     {group.teams.map(team => <QualifierTeam team={team} rating={teamRatings[String(team.number)]} />)}
-                  </ul> : <p class="qualifier-pending">No assignments published for this event yet.</p>}
+                  </ul></details></> : <p class="qualifier-pending">No assignments published for this event yet.</p>}
                 </section>
               )}
             </div>
@@ -147,7 +159,7 @@ const categories: { id: string; name: string; description: string; groups: Event
             <p>Practice, scrimmage, off-season, and premier invitational events do not raise the rating. Individual awards do not prove a team reached finals. Worlds division results are distinguished from overall World Championship finals. Scores use the highest milestone, so older achievements remain visible.</p>
           </details>
         </section>
-        <p class="qualifier-footnote">Dates, venues, and capacities follow the November–December 2026 NorCal qualifying preference schedule. Counts reflect published assignments, not guaranteed availability. Select a team’s name for its official FIRST page, or NorCal status for its local assignments.</p>
+        <p class="qualifier-footnote">Dates, venues, and capacities follow the 2026–27 NorCal qualifying preference schedule. Counts reflect published assignments, not guaranteed availability. Select a team’s name for its official FIRST page, or NorCal status for its local assignments.</p>
       </main>
       <footer class="site-footer"><span>ECLIPSE 30618 &mdash; FTC</span><a href={snapshot.source}>Source: NorCal FTC ↗</a></footer>
     </div>

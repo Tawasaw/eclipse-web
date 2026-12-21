@@ -1,11 +1,13 @@
 import importlib.util
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 spec = importlib.util.spec_from_file_location("ratings", ROOT / "scripts/update-team-ratings.py")
 ratings = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(ratings)
@@ -26,6 +28,38 @@ def participation(wins, losses, kind="Qualifier", **changes):
 
 
 class TeamRatingTests(unittest.TestCase):
+    def test_two_season_results_and_stage(self):
+        current = participation(3, 2, season=2026, start="2026-12-06")
+        current["stats"].update(rank=6, opr={"totalPoints": 56.3})
+        metadata = team([{"event": current["event"], "type": "Inspire", "placement": 2}])
+        events = [current, participation(2, 3), participation(5, 0, season=2024),
+                  participation(1, 4, "Championship"), participation(0, 0, "FIRSTChampionship"),
+                  participation(3, 1, finished=False)]
+        results = ratings.qualifier_results(metadata, events)
+        self.assertEqual([q["season"] for q in results], [2025, 2026])
+        self.assertEqual(results[0]["awards"], [])
+        self.assertEqual(results[1]["awards"], ["Inspire #2"])
+        self.assertEqual(results[1]["opr"], 56.3)
+        self.assertEqual(ratings.previous_stage(events), "Regional")
+
+    def test_first_reports(self):
+        from first_results import parse_report
+        def table(rows):
+            return "<table>" + "".join("<tr><td>" + "</td><td>".join(row) + "</td></tr>"
+                                       for row in rows) + "</table>"
+        points = parse_report(table([
+            ["Rank", "Team Number", "Team Name", "Total Pts", "Judging", "Playoff",
+             "Selection", "Qualification", "# Advanced"],
+            ["1", "5773", "Ink and Metal", "99", "30", "40", "19", "10", "1"],
+            ["6", "11311", "Paragon", "50", "12", "10", "17", "11", "-"]]))
+        self.assertTrue(points["5773"]["advanced"])
+        self.assertFalse(points["11311"]["advanced"])
+        self.assertEqual(points["11311"]["playoff"], "3rd")
+        alliances = parse_report(table([["Alliance", "Captain", "Round 1"],
+                                        ["Alliance Seed 2", "23641 Cuberobot", "5773 Ink and Metal"]]))
+        self.assertEqual(alliances["5773"]["alliance"], "A2 pick")
+        self.assertEqual(alliances["23641"]["alliance"], "A2 captain")
+
     def test_all_ten_levels(self):
         cases = [
             (10, "FIRSTChampionship", "Winner", None),

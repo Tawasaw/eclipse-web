@@ -1,11 +1,13 @@
 import importlib.util
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 spec = importlib.util.spec_from_file_location("updater", ROOT / "scripts/update-qualifiers.py")
 updater = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(updater)
@@ -20,6 +22,10 @@ class QualifiersTest(unittest.TestCase):
             {"number": 30618, "name": "Eclipse", "city": "San Jose"}])
         # The source has malformed </TD tags, plus a registration link in slot two.
         self.assertEqual(updater.parse_assignments(STATUS, 30618, EVENTS), (["TPS_1"], []))
+
+    def test_registration_prompts_are_not_assignments(self):
+        html = STATUS.replace("TPS_1", "ROS").replace("2nd Play Preferences", "Register 2nd Play")
+        self.assertEqual(updater.parse_assignments(html, 30618, EVENTS), (["ROS"], []))
 
     def test_multiple_assignments_and_unknown_event(self):
         html = STATUS.replace("2nd Play Preferences", "San Jose #2").replace(

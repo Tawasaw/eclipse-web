@@ -811,3 +811,23 @@ html.qualifier-document { scroll-snap-type: none; }
 .qualifier-rating-rubric li { border-top: 1px solid var(--color-neutral-600); padding-top: 12px; }
 .qualifier-rating-rubric p { margin: 6px 0 0; font-size: 0.9rem; }
 @media (max-width: 650px) { .qualifier-rating-rubric { grid-template-columns: 1fr; } }
+
+/* First qualifier comparisons */
+.tracker { scroll-margin-top: 120px; overflow-x: auto; border: 1px solid color-mix(in srgb, var(--color-text) 25%, transparent); }
+.tracker table { width: 100%; min-width: 1140px; border-collapse: separate; border-spacing: 0; font-size: .84rem; font-variant-numeric: tabular-nums; line-height: 1.4; text-align: left; }
+.tracker th, .tracker td { padding: 12px 9px; background: var(--row-bg, var(--color-bg)); border-bottom: 1px solid color-mix(in srgb, var(--color-text) 15%, transparent); }
+.tracker thead { --row-bg: var(--color-accent-900); color: white; white-space: nowrap; }
+.tracker tbody tr:nth-child(even) { --row-bg: color-mix(in srgb, var(--color-text) 5%, var(--color-bg)); }
+.tracker tbody tr:hover, .tracker tr[data-number="30618"] { --row-bg: color-mix(in srgb, var(--color-accent) 13%, var(--color-bg)); }
+.tracker th:first-child { position: sticky; left: 0; width: 14%; box-shadow: 1px 0 color-mix(in srgb, var(--color-text) 18%, transparent); }
+.tracker th:nth-child(2) { width: 13%; }
+.tracker th:nth-child(7) { width: 16%; }
+.tracker td:nth-child(4), .tracker td:nth-last-child(-n+3) { white-space: nowrap; }
+.tracker small { display: block; font-size: .78rem; margin-top: 3px; }
+.tracker .upcoming { background: color-mix(in srgb, #f4c445 17%, var(--row-bg, var(--color-bg))); text-align: center; }
+.tracker .advanced { background: var(--color-accent-200); color: var(--color-accent-900); font-weight: 700; }
+.tracker-details summary, .qualifier-rating-intro summary { cursor: pointer; font-weight: 600; color: var(--color-accent-700); padding: 12px 0; }
+@media (max-width: 600px) {
+  .tracker .upcoming { text-align: left; }
+  .tracker th:first-child { width: 106px; max-width: 106px; overflow-wrap: anywhere; }
+}

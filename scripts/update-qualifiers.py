@@ -3,7 +3,7 @@
 
 import argparse
 from datetime import datetime, timezone
-from html.parser import HTMLParser
+from html_tables import Tables
 import json
 from pathlib import Path
 import re
@@ -14,55 +14,6 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 TEAM_LIST = "https://www.norcalftc.org/norcal-ftc-team-list-new/"
 STATUS = "https://www.norcalftc.org/ftc-team-status/?ftcteam="
-
-
-class Tables(HTMLParser):
-    """Read table cells, including NorCal's malformed closing TD tags."""
-
-    def __init__(self, html):
-        super().__init__(convert_charrefs=True)
-        self.tables = []
-        self.table = None
-        self.row = None
-        self.cell = None
-        self.feed(html)
-
-    def finish_cell(self):
-        if self.cell is not None and self.row is not None:
-            self.row.append(re.sub(r"\s+", " ", "".join(self.cell)).strip())
-        self.cell = None
-
-    def finish_row(self):
-        self.finish_cell()
-        if self.row is not None and self.table is not None:
-            self.table.append(self.row)
-        self.row = None
-
-    def handle_starttag(self, tag, attrs):
-        if tag == "table":
-            self.table = []
-        elif tag == "tr" and self.table is not None:
-            self.finish_row()
-            self.row = []
-        elif tag in ("td", "th") and self.row is not None:
-            self.finish_cell()
-            self.cell = []
-        elif tag == "br" and self.cell is not None:
-            self.cell.append(" ")
-
-    def handle_endtag(self, tag):
-        if tag in ("td", "th"):
-            self.finish_cell()
-        elif tag == "tr":
-            self.finish_row()
-        elif tag == "table" and self.table is not None:
-            self.finish_row()
-            self.tables.append(self.table)
-            self.table = None
-
-    def handle_data(self, data):
-        if self.cell is not None:
-            self.cell.append(data)
 
 
 def parse_teams(html):
@@ -108,11 +59,11 @@ def parse_assignments(html, number, events):
         if event_id:
             assigned.append(event_id)
         elif (not value or value.lower() in {"n/a", "none", "tbd", "not assigned", "pending"}
-              or re.fullmatch(r"(?:1st|2nd|3rd) Play Preferences", value, re.I)
+              or re.fullmatch(r"(?:Register (?:1st|2nd|3rd) Play|(?:1st|2nd|3rd) Play Preferences)", value, re.I)
               or re.fullmatch(r"available after (?:1st|2nd|3rd) play registration", value, re.I)):
             continue
         else:
-            # Keep assignments to events outside the supplied seven; never guess a date.
+            # Keep assignments to events outside the dated schedule; never guess a date.
             unmapped.append(value)
     return sorted(set(assigned)), sorted(set(unmapped))
 
